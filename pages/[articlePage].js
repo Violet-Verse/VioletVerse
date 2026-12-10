@@ -708,6 +708,7 @@ const Article = ({
                         lg: "15%",
                         xl: "20%",
                     },
+                    pt: { xs: "5rem", sm: "5.5rem" },
                 }}
             >
                 <Grid
